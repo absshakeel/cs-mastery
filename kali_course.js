@@ -3378,9 +3378,9 @@ function initMatrix() {
   const chars = 'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン0123456789ABCDEF';
 
   function draw() {
-    ctx.fillStyle = 'rgba(255,255,255,0.08)';
+    ctx.fillStyle = 'rgba(11,15,23,0.06)';
     ctx.fillRect(0, 0, w, h);
-    ctx.fillStyle = '#94a3b833';
+    ctx.fillStyle = '#38bdf833';
     ctx.font = '14px monospace';
     for (let i = 0; i < drops.length; i++) {
       const c = chars[Math.floor(Math.random() * chars.length)];

@@ -3378,9 +3378,9 @@ function initMatrix() {
   const chars = 'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン0123456789ABCDEF';
 
   function draw() {
-    ctx.fillStyle = 'rgba(6,6,12,0.05)';
+    ctx.fillStyle = 'rgba(9,5,16,0.06)';
     ctx.fillRect(0, 0, w, h);
-    ctx.fillStyle = '#00ff8855';
+    ctx.fillStyle = '#ff007f66';
     ctx.font = '14px monospace';
     for (let i = 0; i < drops.length; i++) {
       const c = chars[Math.floor(Math.random() * chars.length)];
@@ -3471,12 +3471,12 @@ function renderWelcome() {
 
   main.innerHTML = `
     <div class="welcome-screen">
-      <div class="welcome-badge">🔐 Complete Professional Course</div>
+      <div class="welcome-badge">🛡️ Complete Professional Mastery Course</div>
       <h1 class="welcome-heading">
-        Master <span class="gradient-text">Kali Linux</span><br>& Linux for <span class="gradient-text">Hackers</span>
+        Cyber Security & <span class="gradient-text">Ethical Hacking</span><br><span class="gradient-text">Mastery</span>
       </h1>
       <p class="welcome-desc">
-        From absolute beginner to advanced penetration tester. Learn every command, every tool, and every technique used by professional ethical hackers — all in one comprehensive, beautifully designed course.
+        From absolute Linux fundamentals to advanced web penetration testing. Master every tool, command, and vulnerability exploitation technique used by world-class security engineers — in one interactive, beautifully designed course.
       </p>
       <div class="stats-row">
         <div class="stat-card">
